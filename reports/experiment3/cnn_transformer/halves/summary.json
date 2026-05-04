@@ -1,0 +1,15 @@
+{
+  "experiment": "experiment3_hcmyo_scratch_v2",
+  "model": "cnn_transformer",
+  "protocol": "halves",
+  "aggregate": {
+    "val_acc_mean": 0.9318666666666666,
+    "val_acc_std": 0.02028650344988566,
+    "val_f1_mean": 0.9317688988658367,
+    "val_f1_std": 0.020345121137045532,
+    "test_acc_mean": 0.9244666666666667,
+    "test_acc_std": 0.01611279684667507,
+    "test_f1_mean": 0.9243243636929686,
+    "test_f1_std": 0.016243085567639606
+  }
+}

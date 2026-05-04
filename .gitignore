@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.__pyc
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+runs/
+
+# local data path
+config.py
+
+# generated datasets / local analysis artifacts
+dataset_analys/*
+!dataset_analys/*.ipynb
+
+# experiment artifacts
+experiments/experiment1/results/
+experiments/experiment1/test_results/
+experiments/experiment2/results/
+experiments/experiment2/test_results/
+experiments/experiment3/results/
+experiments/experiment3/test_results/
+experiments/experiment4/results/
+experiments/experiment4/test_results/
+
+# Word docs / report files (not pushed)
+*.docx
+~$*

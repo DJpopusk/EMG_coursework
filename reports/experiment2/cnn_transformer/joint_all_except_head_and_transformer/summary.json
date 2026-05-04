@@ -1,0 +1,16 @@
+{
+  "experiment": "experiment2_original_to_hcmyo",
+  "model": "cnn_transformer",
+  "protocol": "joint",
+  "freeze_mode": "all_except_head_and_transformer",
+  "aggregate": {
+    "val_acc_mean": 0.21766666666666665,
+    "val_acc_std": 0.09206125979778658,
+    "val_f1_mean": 0.19652075758264512,
+    "val_f1_std": 0.09672575484780889,
+    "test_acc_mean": 0.19409999999999997,
+    "test_acc_std": 0.07717208044364231,
+    "test_f1_mean": 0.1674095818636663,
+    "test_f1_std": 0.08578185151008542
+  }
+}

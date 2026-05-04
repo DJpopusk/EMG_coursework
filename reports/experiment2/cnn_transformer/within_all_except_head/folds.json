@@ -1,0 +1,380 @@
+[
+  {
+    "fold_id": 0,
+    "fold": "within_S01_0",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 169,
+    "best_val_score": 0.3325750641489289,
+    "val_acc": 0.36967930029154517,
+    "val_f1": 0.3325750641489289,
+    "test_acc": 0.3568929321203639,
+    "test_f1": 0.315862079326496,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 1,
+    "fold": "within_S01_1",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 272,
+    "best_val_score": 0.3526888068744706,
+    "val_acc": 0.3900874635568513,
+    "val_f1": 0.3526888068744706,
+    "test_acc": 0.40377886634009796,
+    "test_f1": 0.36852607503925194,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 2,
+    "fold": "within_S01_2",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 147,
+    "best_val_score": 0.3356330214088106,
+    "val_acc": 0.37259475218658894,
+    "val_f1": 0.3356330214088106,
+    "test_acc": 0.3729881035689293,
+    "test_f1": 0.3383724363553099,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 3,
+    "fold": "within_S01_3",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 212,
+    "best_val_score": 0.35376654913104216,
+    "val_acc": 0.3865889212827988,
+    "val_f1": 0.35376654913104216,
+    "test_acc": 0.3918824352694192,
+    "test_f1": 0.35340520684355026,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 4,
+    "fold": "within_S01_4",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 188,
+    "best_val_score": 0.328483355275733,
+    "val_acc": 0.36676384839650145,
+    "val_f1": 0.328483355275733,
+    "test_acc": 0.3760504201680672,
+    "test_f1": 0.34129815639149264,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 5,
+    "fold": "within_S01_5",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 187,
+    "best_val_score": 0.3670669183689365,
+    "val_acc": 0.4,
+    "val_f1": 0.3670669183689365,
+    "test_acc": 0.38305322128851543,
+    "test_f1": 0.34938360671948915,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 6,
+    "fold": "within_S01_6",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S01"
+    },
+    "best_epoch": 225,
+    "best_val_score": 0.35137860317346015,
+    "val_acc": 0.3877551020408163,
+    "val_f1": 0.35137860317346015,
+    "test_acc": 0.37324929971988796,
+    "test_f1": 0.333538192015291,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 7,
+    "fold": "within_S02_0",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 270,
+    "best_val_score": 0.4121266181709341,
+    "val_acc": 0.4303206997084548,
+    "val_f1": 0.4121266181709341,
+    "test_acc": 0.4464660601819454,
+    "test_f1": 0.425312000762438,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 8,
+    "fold": "within_S02_1",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 203,
+    "best_val_score": 0.39294411984867816,
+    "val_acc": 0.4087463556851312,
+    "val_f1": 0.39294411984867816,
+    "test_acc": 0.4352694191742477,
+    "test_f1": 0.4238877688392142,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 9,
+    "fold": "within_S02_2",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 215,
+    "best_val_score": 0.43357171735578925,
+    "val_acc": 0.443731778425656,
+    "val_f1": 0.43357171735578925,
+    "test_acc": 0.4072778166550035,
+    "test_f1": 0.39426880700140277,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 10,
+    "fold": "within_S02_3",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 255,
+    "best_val_score": 0.3999353693359824,
+    "val_acc": 0.4145772594752187,
+    "val_f1": 0.3999353693359824,
+    "test_acc": 0.4100769769069279,
+    "test_f1": 0.3869436688311837,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 11,
+    "fold": "within_S02_4",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 282,
+    "best_val_score": 0.4186340073535219,
+    "val_acc": 0.4425655976676385,
+    "val_f1": 0.4186340073535219,
+    "test_acc": 0.4117647058823529,
+    "test_f1": 0.3921430286808107,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 12,
+    "fold": "within_S02_5",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 295,
+    "best_val_score": 0.4001057611174324,
+    "val_acc": 0.4163265306122449,
+    "val_f1": 0.4001057611174324,
+    "test_acc": 0.44467787114845936,
+    "test_f1": 0.4255961193606592,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 13,
+    "fold": "within_S02_6",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S02"
+    },
+    "best_epoch": 295,
+    "best_val_score": 0.42713988363001265,
+    "val_acc": 0.4448979591836735,
+    "val_f1": 0.42713988363001265,
+    "test_acc": 0.44467787114845936,
+    "test_f1": 0.4268710902091592,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 14,
+    "fold": "within_S03_0",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 297,
+    "best_val_score": 0.34877761101708427,
+    "val_acc": 0.3568513119533528,
+    "val_f1": 0.34877761101708427,
+    "test_acc": 0.36878936319104266,
+    "test_f1": 0.3555681016355908,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 15,
+    "fold": "within_S03_1",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 293,
+    "best_val_score": 0.3752312547938286,
+    "val_acc": 0.3825072886297376,
+    "val_f1": 0.3752312547938286,
+    "test_acc": 0.3729881035689293,
+    "test_f1": 0.3586826330336394,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 16,
+    "fold": "within_S03_2",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 293,
+    "best_val_score": 0.3685641126160467,
+    "val_acc": 0.3749271137026239,
+    "val_f1": 0.3685641126160467,
+    "test_acc": 0.363890832750175,
+    "test_f1": 0.355625694071774,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 17,
+    "fold": "within_S03_3",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 254,
+    "best_val_score": 0.3720935459520257,
+    "val_acc": 0.3819241982507289,
+    "val_f1": 0.3720935459520257,
+    "test_acc": 0.38488453463960814,
+    "test_f1": 0.3771063054966011,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 18,
+    "fold": "within_S03_4",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 172,
+    "best_val_score": 0.3605098032787764,
+    "val_acc": 0.37317784256559766,
+    "val_f1": 0.3605098032787764,
+    "test_acc": 0.3963585434173669,
+    "test_f1": 0.39329402347920006,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 19,
+    "fold": "within_S03_5",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 287,
+    "best_val_score": 0.38963812596914627,
+    "val_acc": 0.39708454810495625,
+    "val_f1": 0.38963812596914627,
+    "test_acc": 0.3753501400560224,
+    "test_f1": 0.3698044160097777,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  },
+  {
+    "fold_id": 20,
+    "fold": "within_S03_6",
+    "freeze_mode": "all_except_head",
+    "metadata": {
+      "protocol": "within_subject",
+      "subject": "S03"
+    },
+    "best_epoch": 267,
+    "best_val_score": 0.37624921872411937,
+    "val_acc": 0.3807580174927114,
+    "val_f1": 0.37624921872411937,
+    "test_acc": 0.3746498599439776,
+    "test_f1": 0.35987954282644247,
+    "experiment": "experiment2_original_to_hcmyo_v2",
+    "model": "cnn_transformer",
+    "protocol": "within"
+  }
+]
